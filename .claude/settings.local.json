@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "WebSearch",
+      "Bash(npm run build:*)",
+      "mcp__supabase__list_tables",
+      "mcp__supabase__list_migrations",
+      "mcp__supabase__apply_migration",
+      "mcp__supabase__get_advisors",
+      "mcp__supabase__execute_sql",
+      "mcp__supabase__generate_typescript_types",
+      "WebFetch(domain:developers.kakao.com)",
+      "mcp__supabase__search_docs",
+      "WebFetch(domain:hellodify.com)",
+      "Bash(taskkill:*)",
+      "Bash(npx playwright install:*)",
+      "Bash(npm run dev)",
+      "Bash(curl:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}
